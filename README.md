@@ -11,8 +11,6 @@ ______  ___  _____
 
 A small, readable, **fully local** Retrieval-Augmented Generation pipeline in ~500 lines of Python. No cloud APIs, no API keys, no surprise bills. Reads PDFs, chunks them, embeds with a local model, stores them in a real vector DB, and answers questions grounded in the document.
 
-Built as a companion / alternative to the .NET version in [`AI-Document-Chatbot-RAG-`](https://github.com/ZalaAvinash/AI-Document-Chatbot-RAG-) — same problem, same Ollama models, different language.
-
 ---
 
 ## ✨ What you get
@@ -38,7 +36,7 @@ PDF → extract text → chunk → embed → store → retrieve → prompt LLM �
 
 ```bash
 # 1. Get the code
-git clone https://github.com/ZalaAvinash/rag-from-scratch-python.git
+git clone https://github.com/Rakshugow/rag-from-scratch-python.git
 cd rag-from-scratch-python
 
 # 2. Create venv + install
@@ -135,7 +133,6 @@ rag-from-scratch-python/
 ├── pyproject.toml         ← pytest config + src layout
 ├── requirements.txt
 ├── requirements-dev.txt   ← pytest, coverage
-├── LICENSE                ← MIT
 └── README.md
 ```
 
@@ -207,11 +204,5 @@ Most RAG tutorials skip the parts that actually matter: chunker parameters, prom
 
 ## 🔗 Related projects
 
-* [AI-Document-Chatbot-RAG-](https://github.com/ZalaAvinash/AI-Document-Chatbot-RAG-) — same idea, built in .NET 8
-* [dotnet-clean-architecture-starter](https://github.com/ZalaAvinash/dotnet-clean-architecture-starter) — Clean Architecture reference in .NET 8
-
----
-
-## 📄 License
-
-MIT — see [LICENSE](LICENSE).
+* [Offline-AI](https://github.com/Rakshugow/Offline-AI) — air-gapped, plug-and-play local AI environment powered by Ollama
+* [my-portfolio](https://github.com/Rakshugow/my-portfolio) — personal developer portfolio built with React, Vite & Motion
